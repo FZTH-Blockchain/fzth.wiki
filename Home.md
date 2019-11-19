@@ -1,1 +1,1 @@
-Welcome to the fzth wiki!
+- [Jekyll 搭建 Github Pages](https://github.com/FZTH-Blockchain/fzth/wiki/%5B%E6%95%99%E5%AD%B8%5D-Jekyll-%E6%90%AD%E5%BB%BA-Github-Pages)
